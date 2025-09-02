@@ -1,0 +1,5 @@
+=== LOG_ANALYZER DEMO RUN ===
+
+This file shows an example run of the log_analyzer project on Windows 11.
+
+See screenshots in assets/screenshots/ for visuals.
